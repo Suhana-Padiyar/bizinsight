@@ -1,0 +1,221 @@
+order_id,item_name,category,quantity,price,order_date,order_time,customer_type
+33,Masala Chai,Beverages,2,40,2026-09-01,19:34,new
+60,Pasta,Meals,2,200,2026-09-01,10:09,returning
+158,Cold Coffee,Beverages,3,90,2026-09-01,08:29,returning
+164,Cold Coffee,Beverages,1,90,2026-09-01,13:13,returning
+173,Masala Chai,Beverages,3,40,2026-09-01,09:05,returning
+201,Paneer Sandwich,Snacks,3,120,2026-09-01,09:13,new
+84,Veg Burger,Snacks,4,150,2026-09-02,13:59,returning
+20,Paneer Sandwich,Snacks,3,120,2026-09-03,17:10,returning
+76,Veg Burger,Snacks,3,150,2026-09-03,14:33,returning
+82,Paneer Sandwich,Snacks,1,120,2026-09-03,20:51,returning
+103,Veg Burger,Snacks,3,150,2026-09-03,13:40,new
+121,Veg Burger,Snacks,4,150,2026-09-03,13:04,returning
+145,Cold Coffee,Beverages,4,90,2026-09-03,14:26,returning
+150,Brownie,Desserts,1,110,2026-09-03,10:27,returning
+34,Paneer Sandwich,Snacks,2,120,2026-09-04,09:39,returning
+3,Cold Coffee,Beverages,5,90,2026-09-05,09:26,new
+89,Paneer Sandwich,Snacks,2,120,2026-09-05,08:46,returning
+99,Cold Coffee,Beverages,3,90,2026-09-05,13:22,new
+155,Cold Coffee,Beverages,4,90,2026-09-05,20:08,returning
+15,Veg Burger,Snacks,2,150,2026-09-06,20:48,returning
+217,Brownie,Desserts,4,110,2026-09-06,17:03,returning
+6,Veg Burger,Snacks,1,150,2026-09-07,12:35,new
+86,Paneer Sandwich,Snacks,2,120,2026-09-07,10:59,returning
+110,Pasta,Meals,1,200,2026-09-07,20:40,returning
+132,Brownie,Desserts,1,110,2026-09-07,13:03,returning
+137,Veg Burger,Snacks,2,150,2026-09-07,18:10,returning
+168,Veg Burger,Snacks,1,150,2026-09-07,12:38,new
+169,Veg Burger,Snacks,2,150,2026-09-07,08:25,returning
+63,Pasta,Meals,2,200,2026-09-08,12:17,new
+179,Masala Chai,Beverages,2,40,2026-09-08,13:47,new
+9,Pasta,Meals,1,200,2026-09-09,19:39,new
+18,Thali,Meals,3,180,2026-09-09,08:41,returning
+65,Brownie,Desserts,3,110,2026-09-09,17:39,returning
+112,Brownie,Desserts,1,110,2026-09-09,18:42,returning
+182,Thali,Meals,2,180,2026-09-09,08:06,returning
+70,Veg Burger,Snacks,3,150,2026-09-10,12:50,new
+94,Masala Chai,Beverages,3,40,2026-09-10,20:27,new
+131,Veg Burger,Snacks,4,150,2026-09-10,13:48,returning
+157,Masala Chai,Beverages,2,40,2026-09-10,13:24,returning
+189,Masala Chai,Beverages,1,40,2026-09-10,13:13,new
+200,Cold Coffee,Beverages,2,90,2026-09-10,13:28,returning
+48,Paneer Sandwich,Snacks,1,120,2026-09-11,20:58,returning
+78,Masala Chai,Beverages,3,40,2026-09-11,13:02,new
+95,Masala Chai,Beverages,4,40,2026-09-11,20:55,returning
+4,Cold Coffee,Beverages,5,90,2026-09-12,18:03,returning
+40,Paneer Sandwich,Snacks,4,120,2026-09-12,13:58,new
+50,Paneer Sandwich,Snacks,5,120,2026-09-12,14:25,returning
+102,Brownie,Desserts,5,110,2026-09-12,10:37,new
+123,Masala Chai,Beverages,4,40,2026-09-12,10:23,new
+64,Brownie,Desserts,5,110,2026-09-13,18:35,new
+46,Cold Coffee,Beverages,4,90,2026-09-14,12:12,returning
+54,Brownie,Desserts,2,110,2026-09-14,18:27,new
+61,Pasta,Meals,1,200,2026-09-16,18:20,returning
+120,Veg Burger,Snacks,2,150,2026-09-16,18:19,new
+174,Veg Burger,Snacks,2,150,2026-09-16,18:24,returning
+192,Brownie,Desserts,3,110,2026-09-16,13:17,returning
+199,Cold Coffee,Beverages,2,90,2026-09-16,08:38,returning
+57,Veg Burger,Snacks,3,150,2026-09-17,08:57,returning
+79,Paneer Sandwich,Snacks,3,120,2026-09-17,14:25,new
+85,Pasta,Meals,2,200,2026-09-17,08:07,new
+93,Brownie,Desserts,3,110,2026-09-18,14:03,new
+37,Masala Chai,Beverages,4,40,2026-09-19,09:47,returning
+39,Paneer Sandwich,Snacks,2,120,2026-09-19,18:48,returning
+106,Thali,Meals,5,180,2026-09-19,08:46,returning
+127,Thali,Meals,4,180,2026-09-19,14:24,returning
+213,Masala Chai,Beverages,5,40,2026-09-19,20:05,returning
+1,Paneer Sandwich,Snacks,2,120,2026-09-20,14:04,returning
+71,Brownie,Desserts,4,110,2026-09-20,20:09,returning
+133,Paneer Sandwich,Snacks,4,120,2026-09-20,12:27,returning
+153,Cold Coffee,Beverages,2,90,2026-09-20,10:52,returning
+32,Veg Burger,Snacks,3,150,2026-09-21,09:38,new
+38,Veg Burger,Snacks,1,150,2026-09-21,18:13,returning
+51,Masala Chai,Beverages,2,40,2026-09-21,10:01,new
+187,Veg Burger,Snacks,4,150,2026-09-21,12:04,returning
+207,Masala Chai,Beverages,3,40,2026-09-21,14:26,returning
+211,Veg Burger,Snacks,1,150,2026-09-21,14:52,new
+215,Paneer Sandwich,Snacks,2,120,2026-09-21,18:59,new
+14,Veg Burger,Snacks,2,150,2026-09-22,13:59,returning
+23,Masala Chai,Beverages,4,40,2026-09-22,17:35,returning
+88,Pasta,Meals,3,200,2026-09-23,13:51,new
+8,Pasta,Meals,2,200,2026-09-24,09:23,new
+27,Brownie,Desserts,3,110,2026-09-24,13:00,new
+194,Cold Coffee,Beverages,2,90,2026-09-24,12:09,returning
+204,Paneer Sandwich,Snacks,3,120,2026-09-24,19:04,new
+42,Pasta,Meals,4,200,2026-09-25,12:47,new
+90,Pasta,Meals,4,200,2026-09-25,18:15,returning
+134,Paneer Sandwich,Snacks,4,120,2026-09-25,13:56,new
+171,Paneer Sandwich,Snacks,4,120,2026-09-25,10:02,returning
+195,Pasta,Meals,1,200,2026-09-25,13:25,returning
+49,Brownie,Desserts,3,110,2026-09-26,17:27,returning
+68,Paneer Sandwich,Snacks,3,120,2026-09-26,17:26,new
+101,Pasta,Meals,2,200,2026-09-26,12:05,returning
+116,Pasta,Meals,3,200,2026-09-26,09:21,returning
+176,Veg Burger,Snacks,5,150,2026-09-26,13:12,returning
+210,Thali,Meals,5,180,2026-09-26,14:13,new
+114,Cold Coffee,Beverages,5,90,2026-09-27,12:31,returning
+141,Masala Chai,Beverages,5,40,2026-09-27,18:35,new
+146,Pasta,Meals,4,200,2026-09-27,14:21,new
+203,Masala Chai,Beverages,4,40,2026-09-27,08:26,returning
+55,Brownie,Desserts,3,110,2026-09-28,08:13,returning
+220,Cold Coffee,Beverages,4,90,2026-09-28,08:33,new
+5,Masala Chai,Beverages,1,40,2026-09-29,20:36,returning
+41,Paneer Sandwich,Snacks,3,120,2026-09-29,18:40,new
+73,Cold Coffee,Beverages,4,90,2026-09-29,10:32,returning
+83,Masala Chai,Beverages,3,40,2026-09-29,09:55,new
+26,Cold Coffee,Beverages,2,90,2026-09-30,20:00,returning
+108,Pasta,Meals,1,200,2026-09-30,09:02,new
+198,Brownie,Desserts,3,110,2026-09-30,17:02,returning
+56,Pasta,Meals,3,200,2026-10-01,19:16,returning
+12,Thali,Meals,3,180,2026-10-02,09:33,returning
+22,Cold Coffee,Beverages,4,90,2026-10-02,14:58,returning
+111,Thali,Meals,3,180,2026-10-02,17:00,returning
+143,Cold Coffee,Beverages,2,90,2026-10-02,09:21,returning
+159,Paneer Sandwich,Snacks,2,120,2026-10-02,17:35,new
+35,Cold Coffee,Beverages,4,90,2026-10-03,13:30,new
+98,Masala Chai,Beverages,4,40,2026-10-04,13:35,returning
+139,Thali,Meals,3,180,2026-10-04,14:19,returning
+181,Masala Chai,Beverages,4,40,2026-10-04,13:19,new
+122,Veg Burger,Snacks,2,150,2026-10-05,14:58,new
+44,Masala Chai,Beverages,3,40,2026-10-06,17:12,returning
+81,Masala Chai,Beverages,2,40,2026-10-06,08:27,new
+147,Veg Burger,Snacks,3,150,2026-10-06,19:08,returning
+96,Thali,Meals,2,180,2026-10-07,19:44,returning
+130,Thali,Meals,3,180,2026-10-08,13:04,returning
+166,Paneer Sandwich,Snacks,4,120,2026-10-08,09:39,new
+117,Thali,Meals,2,180,2026-10-09,19:00,returning
+185,Brownie,Desserts,2,110,2026-10-09,10:20,returning
+87,Thali,Meals,3,180,2026-10-10,18:18,returning
+92,Pasta,Meals,3,200,2026-10-10,12:21,new
+165,Cold Coffee,Beverages,3,90,2026-10-10,12:29,new
+175,Brownie,Desserts,2,110,2026-10-10,14:03,returning
+208,Thali,Meals,2,180,2026-10-10,14:19,returning
+16,Pasta,Meals,4,200,2026-10-11,13:38,returning
+144,Masala Chai,Beverages,4,40,2026-10-11,12:16,returning
+170,Thali,Meals,2,180,2026-10-11,09:59,new
+100,Masala Chai,Beverages,1,40,2026-10-13,14:30,returning
+128,Masala Chai,Beverages,3,40,2026-10-13,08:48,returning
+142,Veg Burger,Snacks,4,150,2026-10-13,17:08,returning
+138,Veg Burger,Snacks,3,150,2026-10-14,13:16,returning
+163,Thali,Meals,3,180,2026-10-14,14:43,returning
+180,Pasta,Meals,3,200,2026-10-14,13:21,returning
+202,Paneer Sandwich,Snacks,1,120,2026-10-14,10:13,returning
+45,Pasta,Meals,3,200,2026-10-15,17:23,new
+53,Veg Burger,Snacks,2,150,2026-10-15,10:01,new
+209,Pasta,Meals,4,200,2026-10-16,14:01,returning
+2,Masala Chai,Beverages,2,40,2026-10-17,19:58,returning
+11,Veg Burger,Snacks,3,150,2026-10-17,13:50,new
+75,Thali,Meals,4,180,2026-10-17,08:35,returning
+109,Thali,Meals,5,180,2026-10-17,09:53,returning
+186,Veg Burger,Snacks,2,150,2026-10-17,19:32,new
+212,Veg Burger,Snacks,3,150,2026-10-17,17:08,new
+193,Paneer Sandwich,Snacks,4,120,2026-10-18,13:12,returning
+214,Pasta,Meals,3,200,2026-10-18,18:09,returning
+25,Paneer Sandwich,Snacks,2,120,2026-10-19,12:05,new
+172,Thali,Meals,3,180,2026-10-19,13:28,new
+149,Cold Coffee,Beverages,4,90,2026-10-20,14:27,returning
+216,Masala Chai,Beverages,2,40,2026-10-20,17:19,new
+218,Thali,Meals,2,180,2026-10-20,09:40,new
+30,Brownie,Desserts,4,110,2026-10-21,14:25,new
+129,Brownie,Desserts,2,110,2026-10-21,09:45,new
+140,Pasta,Meals,2,200,2026-10-21,09:41,new
+206,Masala Chai,Beverages,2,40,2026-10-21,20:40,returning
+31,Veg Burger,Snacks,2,150,2026-10-22,08:04,new
+135,Brownie,Desserts,2,110,2026-10-22,18:46,new
+178,Brownie,Desserts,4,110,2026-10-22,08:02,returning
+219,Pasta,Meals,2,200,2026-10-22,19:53,returning
+136,Masala Chai,Beverages,2,40,2026-10-23,17:41,returning
+160,Masala Chai,Beverages,3,40,2026-10-23,20:03,new
+7,Paneer Sandwich,Snacks,2,120,2026-10-24,10:36,returning
+74,Paneer Sandwich,Snacks,4,120,2026-10-24,12:20,new
+162,Cold Coffee,Beverages,3,90,2026-10-25,13:31,new
+24,Cold Coffee,Beverages,3,90,2026-10-26,18:45,returning
+91,Masala Chai,Beverages,4,40,2026-10-26,20:34,returning
+69,Veg Burger,Snacks,1,150,2026-10-27,13:42,new
+13,Paneer Sandwich,Snacks,1,120,2026-10-28,13:07,returning
+19,Thali,Meals,4,180,2026-10-28,13:56,returning
+17,Pasta,Meals,1,200,2026-10-29,09:17,returning
+97,Masala Chai,Beverages,2,40,2026-10-29,10:17,returning
+154,Thali,Meals,1,180,2026-10-29,09:00,new
+191,Veg Burger,Snacks,2,150,2026-10-29,19:47,returning
+52,Pasta,Meals,2,200,2026-10-30,20:39,returning
+72,Cold Coffee,Beverages,1,90,2026-10-30,12:25,returning
+183,Thali,Meals,3,180,2026-10-30,14:58,returning
+197,Thali,Meals,1,180,2026-10-30,08:00,returning
+113,Masala Chai,Beverages,2,40,2026-10-31,13:54,returning
+151,Brownie,Desserts,5,110,2026-10-31,19:00,new
+177,Paneer Sandwich,Snacks,5,120,2026-10-31,08:15,returning
+47,Cold Coffee,Beverages,2,90,2026-11-01,19:30,returning
+67,Pasta,Meals,3,200,2026-11-01,18:44,returning
+115,Masala Chai,Beverages,4,40,2026-11-01,20:49,new
+188,Masala Chai,Beverages,4,40,2026-11-01,18:10,returning
+36,Masala Chai,Beverages,4,40,2026-11-02,17:30,returning
+118,Masala Chai,Beverages,1,40,2026-11-02,13:44,new
+119,Thali,Meals,3,180,2026-11-02,13:29,returning
+126,Masala Chai,Beverages,4,40,2026-11-02,20:25,returning
+167,Cold Coffee,Beverages,1,90,2026-11-02,14:38,new
+21,Masala Chai,Beverages,2,40,2026-11-03,08:49,returning
+105,Thali,Meals,3,180,2026-11-03,10:46,returning
+125,Cold Coffee,Beverages,4,90,2026-11-03,17:01,new
+161,Cold Coffee,Beverages,4,90,2026-11-03,20:05,returning
+184,Brownie,Desserts,4,110,2026-11-03,10:11,new
+190,Veg Burger,Snacks,2,150,2026-11-03,17:14,new
+205,Masala Chai,Beverages,4,40,2026-11-03,18:04,returning
+107,Brownie,Desserts,1,110,2026-11-04,10:52,returning
+196,Cold Coffee,Beverages,2,90,2026-11-04,18:41,new
+29,Brownie,Desserts,1,110,2026-11-05,19:29,returning
+59,Pasta,Meals,4,200,2026-11-05,08:49,new
+66,Pasta,Meals,3,200,2026-11-05,12:28,returning
+77,Paneer Sandwich,Snacks,1,120,2026-11-05,09:58,new
+80,Pasta,Meals,4,200,2026-11-05,19:44,returning
+124,Pasta,Meals,1,200,2026-11-05,13:45,returning
+43,Cold Coffee,Beverages,3,90,2026-11-06,17:46,new
+58,Thali,Meals,2,180,2026-11-06,14:34,new
+62,Pasta,Meals,5,200,2026-11-07,18:50,new
+104,Masala Chai,Beverages,5,40,2026-11-07,10:48,returning
+148,Pasta,Meals,3,200,2026-11-07,20:05,returning
+152,Veg Burger,Snacks,5,150,2026-11-07,17:15,new
+156,Paneer Sandwich,Snacks,5,120,2026-11-07,20:44,new
+10,Veg Burger,Snacks,4,150,2026-11-08,14:29,returning
+28,Veg Burger,Snacks,4,150,2026-11-08,13:08,returning

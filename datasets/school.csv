@@ -1,0 +1,161 @@
+student_id,subject,marks,exam_date,class,exam_type
+S32,English,63,2026-09-01,9A,Midterm
+S20,Social Studies,64,2026-09-01,8B,Unit test
+S33,Science,52,2026-09-01,9A,Midterm
+S02,Social Studies,69,2026-09-02,9A,Quiz
+S24,English,68,2026-09-02,8B,Midterm
+S23,English,88,2026-09-02,9A,Quiz
+S02,Hindi,58,2026-09-02,8B,Unit test
+S04,Hindi,72,2026-09-03,8A,Midterm
+S07,Maths,53,2026-09-04,8A,Unit test
+S26,Maths,63,2026-09-04,8A,Quiz
+S40,Social Studies,69,2026-09-05,8A,Midterm
+S21,Maths,55,2026-09-05,8A,Midterm
+S18,Science,76,2026-09-06,9A,Midterm
+S19,Science,69,2026-09-06,8A,Midterm
+S38,English,68,2026-09-06,8A,Quiz
+S01,Maths,60,2026-09-06,8B,Midterm
+S01,English,62,2026-09-06,8B,Midterm
+S39,Hindi,85,2026-09-06,8B,Unit test
+S14,Hindi,74,2026-09-07,8B,Midterm
+S26,Social Studies,55,2026-09-08,8A,Unit test
+S36,Maths,48,2026-09-09,8B,Quiz
+S22,Science,54,2026-09-12,8A,Midterm
+S35,Social Studies,76,2026-09-12,8B,Unit test
+S23,Social Studies,63,2026-09-12,8B,Midterm
+S30,Social Studies,42,2026-09-14,9A,Midterm
+S20,Science,66,2026-09-15,8B,Unit test
+S08,Maths,68,2026-09-16,8B,Unit test
+S33,Hindi,77,2026-09-16,8B,Quiz
+S09,English,66,2026-09-18,8B,Unit test
+S23,Social Studies,40,2026-09-19,8A,Midterm
+S20,Social Studies,46,2026-09-19,8A,Midterm
+S38,Hindi,81,2026-09-19,9A,Midterm
+S38,Maths,64,2026-09-21,8B,Midterm
+S16,Social Studies,54,2026-09-21,8A,Unit test
+S02,Hindi,64,2026-09-22,9A,Midterm
+S13,Social Studies,43,2026-09-22,8A,Midterm
+S08,Social Studies,57,2026-09-23,8B,Quiz
+S11,Maths,52,2026-09-23,8B,Midterm
+S10,English,73,2026-09-24,9A,Midterm
+S33,Science,68,2026-09-25,9A,Midterm
+S05,English,70,2026-09-25,8B,Unit test
+S15,Maths,51,2026-09-25,8A,Unit test
+S27,Social Studies,58,2026-09-26,9A,Quiz
+S36,Science,60,2026-09-26,9A,Unit test
+S37,Social Studies,79,2026-09-26,8B,Unit test
+S33,Social Studies,74,2026-09-27,8A,Quiz
+S09,Social Studies,62,2026-09-28,8A,Quiz
+S24,Science,67,2026-09-28,8A,Unit test
+S09,Science,72,2026-10-01,8A,Unit test
+S04,English,90,2026-10-01,9A,Quiz
+S25,Social Studies,39,2026-10-02,8A,Midterm
+S26,Hindi,61,2026-10-02,8A,Midterm
+S07,Science,75,2026-10-03,9A,Midterm
+S08,Maths,61,2026-10-03,9A,Midterm
+S40,Social Studies,48,2026-10-05,8B,Quiz
+S09,Hindi,55,2026-10-05,8B,Unit test
+S39,Maths,74,2026-10-05,9A,Unit test
+S16,English,81,2026-10-06,9A,Unit test
+S40,Hindi,64,2026-10-06,9A,Unit test
+S12,Science,87,2026-10-06,9A,Quiz
+S30,Social Studies,52,2026-10-07,9A,Midterm
+S23,Hindi,66,2026-10-07,8B,Midterm
+S04,Science,69,2026-10-08,8A,Quiz
+S22,Science,62,2026-10-09,9A,Quiz
+S24,English,53,2026-10-11,8A,Midterm
+S32,Social Studies,62,2026-10-12,8B,Midterm
+S29,Science,55,2026-10-12,8A,Quiz
+S34,Social Studies,32,2026-10-12,9A,Unit test
+S26,Hindi,52,2026-10-13,8B,Midterm
+S05,Hindi,75,2026-10-14,8B,Unit test
+S13,Maths,68,2026-10-15,8B,Quiz
+S16,English,64,2026-10-15,8A,Midterm
+S01,Social Studies,57,2026-10-15,8A,Quiz
+S27,English,71,2026-10-15,8A,Unit test
+S07,Hindi,33,2026-10-16,9A,Quiz
+S18,Science,72,2026-10-16,8A,Quiz
+S14,English,69,2026-10-16,9A,Midterm
+S13,English,67,2026-10-16,9A,Midterm
+S07,Maths,55,2026-10-17,8B,Unit test
+S08,Social Studies,72,2026-10-17,8B,Quiz
+S09,Science,75,2026-10-18,9A,Midterm
+S36,Social Studies,53,2026-10-18,9A,Midterm
+S30,Hindi,61,2026-10-20,8B,Midterm
+S30,Hindi,56,2026-10-21,8A,Unit test
+S01,Social Studies,72,2026-10-21,8A,Midterm
+S16,English,71,2026-10-22,8B,Quiz
+S03,Maths,49,2026-10-22,8B,Unit test
+S36,Maths,46,2026-10-23,9A,Unit test
+S24,Maths,41,2026-10-23,9A,Unit test
+S02,English,77,2026-10-23,9A,Quiz
+S22,Science,62,2026-10-24,9A,Midterm
+S32,Science,67,2026-10-24,8B,Midterm
+S26,Maths,77,2026-10-24,8A,Midterm
+S01,Science,90,2026-10-25,8A,Unit test
+S33,Science,80,2026-10-25,8B,Unit test
+S37,Science,75,2026-10-26,8B,Quiz
+S34,Social Studies,81,2026-10-26,9A,Quiz
+S32,Hindi,69,2026-10-26,8A,Quiz
+S04,English,66,2026-10-27,9A,Midterm
+S38,Social Studies,82,2026-10-27,8B,Quiz
+S30,Hindi,69,2026-10-28,8B,Midterm
+S09,Science,98,2026-10-28,9A,Midterm
+S38,Maths,71,2026-10-30,9A,Unit test
+S26,Social Studies,58,2026-10-30,8A,Unit test
+S30,Social Studies,50,2026-11-02,8A,Quiz
+S31,Hindi,90,2026-11-04,8A,Unit test
+S04,Hindi,49,2026-11-05,9A,Quiz
+S28,Social Studies,71,2026-11-05,8A,Quiz
+S16,English,64,2026-11-07,8A,Unit test
+S09,English,62,2026-11-09,8A,Unit test
+S24,Science,59,2026-11-10,8B,Quiz
+S28,Maths,62,2026-11-10,9A,Unit test
+S30,Science,87,2026-11-10,8A,Quiz
+S33,Social Studies,63,2026-11-10,8A,Quiz
+S21,English,78,2026-11-10,9A,Unit test
+S39,Social Studies,79,2026-11-11,8B,Quiz
+S21,Hindi,84,2026-11-12,8A,Midterm
+S32,English,71,2026-11-12,8B,Quiz
+S15,Science,51,2026-11-12,8B,Midterm
+S16,Social Studies,61,2026-11-12,8B,Quiz
+S13,English,76,2026-11-12,8B,Unit test
+S29,Maths,64,2026-11-14,8A,Unit test
+S15,Social Studies,72,2026-11-15,9A,Midterm
+S22,Social Studies,60,2026-11-15,8A,Unit test
+S39,Hindi,61,2026-11-16,8A,Midterm
+S07,Social Studies,59,2026-11-17,8B,Quiz
+S17,Hindi,65,2026-11-17,8B,Unit test
+S40,Hindi,82,2026-11-17,8A,Unit test
+S20,English,63,2026-11-17,8B,Midterm
+S31,English,65,2026-11-18,8A,Midterm
+S16,Maths,74,2026-11-19,8A,Unit test
+S39,Science,53,2026-11-19,8B,Midterm
+S11,Hindi,64,2026-11-20,9A,Midterm
+S38,Hindi,82,2026-11-20,9A,Unit test
+S26,Hindi,77,2026-11-21,8B,Midterm
+S11,English,88,2026-11-22,9A,Midterm
+S35,English,90,2026-11-22,9A,Unit test
+S23,Science,67,2026-11-22,9A,Unit test
+S16,English,66,2026-11-23,8A,Unit test
+S02,Social Studies,67,2026-11-25,8A,Unit test
+S13,Science,51,2026-11-26,9A,Unit test
+S05,Maths,75,2026-11-26,9A,Unit test
+S25,Science,62,2026-11-26,8B,Midterm
+S05,Hindi,45,2026-11-26,8B,Unit test
+S38,Maths,46,2026-11-27,8B,Unit test
+S11,Social Studies,58,2026-11-27,8A,Quiz
+S27,Maths,62,2026-11-28,9A,Quiz
+S12,Maths,63,2026-11-28,8A,Quiz
+S33,English,74,2026-11-28,9A,Quiz
+S15,Science,69,2026-11-28,8A,Unit test
+S36,Maths,43,2026-11-29,8B,Unit test
+S08,Social Studies,65,2026-11-29,9A,Unit test
+S09,Maths,31,2026-11-30,8B,Unit test
+S32,Hindi,60,2026-12-01,8A,Unit test
+S11,Science,71,2026-12-02,9A,Quiz
+S11,Hindi,93,2026-12-03,9A,Unit test
+S03,Hindi,67,2026-12-04,9A,Midterm
+S22,Maths,80,2026-12-05,8A,Quiz
+S40,English,74,2026-12-05,8B,Midterm
+S22,English,91,2026-12-05,9A,Quiz

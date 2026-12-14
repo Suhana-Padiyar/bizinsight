@@ -1,0 +1,648 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BizInsight.AI | Data Intelligence</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#20372f;--green:#315b4c;--green2:#527968;
+  --cream:#f7f6f0;--paper:#fffefa;--gold:#c6a66b;
+  --muted:#7c8780;--line:#e8e8df;--rose:#bd897a;
+  --teal:#759c95;--shadow:0 8px 30px rgba(32,55,47,.055);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Karla,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.shell{max-width:1280px;margin:auto;padding:0 34px}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:42px;height:42px;object-fit:contain}
+.brand-name{font-family:"Bricolage Grotesque";font-size:21px;font-weight:700;letter-spacing:-.7px}
+.brand-name span{color:var(--green2)}
+.header-note{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.hero{padding:62px 0 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--green2);font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:"Bricolage Grotesque";font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-2.5px;margin:16px 0}
+h1 em{font-style:normal;color:var(--green2)}
+.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:570px}
+.hero-panel{background:#e9eee8;border-radius:22px;padding:26px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-panel strong{font-family:"Bricolage Grotesque";font-size:19px}
+.hero-panel p{font-size:13px;margin:8px 0 0}
+.panel-stat{font-family:"Bricolage Grotesque";font-size:35px;color:var(--green);margin-top:22px}
+.section{margin:24px 0 38px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:16px}
+.section-head h2{font-family:"Bricolage Grotesque";font-size:23px;margin:0;letter-spacing:-.6px}
+.section-head p{font-size:13px;color:var(--muted);margin:5px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:var(--shadow)}
+.upload-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.dropzone{border:1.5px dashed #bdc9bf;border-radius:14px;padding:27px;text-align:center;background:#fbfcf8;transition:.2s}
+.dropzone.drag{background:#edf3ed;border-color:var(--green)}
+.upload-icon{font-size:27px;margin-bottom:10px}
+.dropzone h3{font-family:"Bricolage Grotesque";font-size:18px;margin-bottom:7px}
+.dropzone p{font-size:13px;color:var(--muted);margin-bottom:17px}
+.btn{border:0;border-radius:9px;padding:11px 17px;font-weight:700;font-size:13px;transition:.2s}
+.btn-primary{background:var(--green);color:white}
+.btn-primary:hover{background:#24483a;transform:translateY(-1px)}
+.btn-light{background:#edf1eb;color:var(--green)}
+.btn-outline{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.sample-list{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.sample-btn{background:#f7f7f1;border:1px solid var(--line);border-radius:9px;padding:11px;text-align:left;color:var(--ink);font-size:13px;font-weight:600}
+.sample-btn:hover{border-color:var(--green2);background:#f0f4ee}
+.file-name{font-size:12px;color:var(--green);font-weight:700;margin-top:12px;word-break:break-all}
+#fileInput{display:none}
+.field-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:17px}
+.field label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:7px}
+.field select,.field input{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);outline:none}
+.field select:focus,.field input:focus{border-color:var(--green2)}
+.action-row{display:flex;align-items:center;gap:10px;margin-top:17px;flex-wrap:wrap}
+.status{font-size:12px;color:var(--muted);margin-left:auto}
+.notice{display:none;padding:12px 15px;border-radius:10px;margin-top:14px;font-size:13px}
+.notice.error{display:block;background:#f9eeeb;color:#9c5145}
+.notice.success{display:block;background:#edf4ed;color:var(--green)}
+#dashboard{display:none}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:19px}
+.kpi-label{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700}
+.kpi-value{font-family:"Bricolage Grotesque";font-size:clamp(22px,3vw,31px);font-weight:700;margin:11px 0 5px;overflow-wrap:anywhere}
+.kpi-sub{font-size:12px;color:var(--muted)}
+.report-intro{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start}
+.report-intro h2{font-family:"Bricolage Grotesque";font-size:25px;margin-bottom:8px}
+.report-intro p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+.pill{display:inline-block;padding:7px 10px;background:#edf2ec;color:var(--green);border-radius:30px;font-size:11px;font-weight:700}
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.chart-card{min-height:300px}
+.chart-title{font-family:"Bricolage Grotesque";font-size:17px;margin-bottom:4px}
+.chart-sub{font-size:12px;color:var(--muted);margin-bottom:18px}
+.chart-wrap{height:220px;position:relative}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fact{padding:13px;background:#f7f7f1;border-radius:10px;font-size:13px;line-height:1.5}
+.recommendations{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.rec{border:1px solid var(--line);border-radius:13px;padding:18px;background:#fffefa}
+.rec-number{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.12em}
+.rec h3{font-family:"Bricolage Grotesque";font-size:17px;margin:8px 0}
+.rec p{font-size:13px;line-height:1.6;color:#66736b;margin:7px 0}
+.rec b{color:var(--ink)}
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f5f6f0;color:var(--green);font-weight:700}
+td{color:#53645b}
+.ask-row{display:flex;gap:9px}
+.ask-row input{flex:1;min-width:0;padding:13px;border:1px solid var(--line);border-radius:9px;background:white}
+.answer{margin-top:14px;padding:15px;background:#f2f5ef;border-radius:10px;font-size:14px;line-height:1.7;white-space:pre-wrap;display:none}
+.quality-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quality{padding:15px;background:#f7f7f1;border-radius:11px}
+.quality strong{display:block;font-family:"Bricolage Grotesque";font-size:23px;margin-bottom:4px}
+.quality span{font-size:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;margin-top:55px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}
+.loading{display:none;color:var(--green);font-size:13px;font-weight:700;margin-top:12px}
+@media(max-width:850px){
+ .shell{padding:0 19px}.hero{grid-template-columns:1fr;padding-top:42px}
+ .upload-grid{grid-template-columns:1fr}.field-grid{grid-template-columns:1fr 1fr}
+ .kpis{grid-template-columns:1fr 1fr}.chart-grid{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+ .header-note{display:none}.field-grid{grid-template-columns:1fr}
+ .recommendations,.facts{grid-template-columns:1fr}
+ .report-intro{grid-template-columns:1fr}.quality-grid{grid-template-columns:1fr}
+ footer{flex-direction:column}.hero{padding-top:32px}
+}
+@media print{
+ body{background:white}.shell{max-width:none;padding:0 10px}
+ header,.hero,.upload-section,.ask-section,.no-print{display:none!important}
+ #dashboard{display:block!important}.card,.kpi{box-shadow:none;break-inside:avoid}
+ footer{margin-top:15px}
+}
+</style>
+</head>
+
+<body>
+<div class="shell">
+<header>
+  <div class="brand">
+    <img src="/static/images/logo.svg" alt="BizInsight.AI">
+    <div class="brand-name">BizInsight<span>.AI</span></div>
+  </div>
+  <div class="header-note">Universal data intelligence</div>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">Make your data meaningful</div>
+    <h1>Your data has a story.<br><em>Let's understand it.</em></h1>
+    <p>Turn spreadsheets into clear insights, useful visualisations and practical recommendations. Upload a CSV and let your data do the talking.</p>
+  </div>
+  <div class="hero-panel">
+    <div>
+      <div class="eyebrow">One workspace. Many possibilities.</div>
+      <strong>From raw records to better decisions.</strong>
+      <p>Explore trends, compare categories, examine data quality and ask questions about your dataset.</p>
+    </div>
+    <div class="panel-stat">01 <span style="font-size:15px;color:var(--muted)">Upload. Analyse. Understand.</span></div>
+  </div>
+</section>
+
+<section class="section upload-section" id="uploadSection">
+  <div class="section-head">
+    <div>
+      <h2>Start with your dataset</h2>
+      <p>Upload a CSV file or explore one of the sample datasets.</p>
+    </div>
+    <span class="pill">CSV · Up to 10 MB</span>
+  </div>
+
+  <div class="upload-grid">
+    <div class="card">
+      <div class="dropzone" id="dropzone">
+        <div class="upload-icon">↥</div>
+        <h3>Bring your data in</h3>
+        <p>Drag and drop your CSV here, or browse files from your device.</p>
+        <button class="btn btn-primary" id="browseBtn">Choose CSV file</button>
+        <input type="file" id="fileInput" accept=".csv,text/csv">
+        <div class="file-name" id="fileName"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="eyebrow">Explore a sample</div>
+      <h3 style="font-family:'Bricolage Grotesque';margin:8px 0 4px">Try it with sample data</h3>
+      <p style="font-size:13px;color:var(--muted);line-height:1.5">See how BizInsight.AI works with different kinds of datasets.</p>
+      <div class="sample-list">
+        <button class="sample-btn" data-sample="cafe">☕ Cafe</button>
+        <button class="sample-btn" data-sample="clinic">✚ Clinic</button>
+        <button class="sample-btn" data-sample="school">▤ School</button>
+        <button class="sample-btn" data-sample="freelancer">✎ Freelancer</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="columnCard" style="display:none;margin-top:15px">
+    <div class="section-head">
+      <div>
+        <h2 style="font-size:19px">Configure your analysis</h2>
+        <p>We detected these fields automatically. You can change them before analysing.</p>
+      </div>
+    </div>
+    <div class="field-grid">
+      <div class="field"><label>Primary metric</label><select id="valueSelect"></select></div>
+      <div class="field"><label>Quantity / multiplier</label><select id="multiplySelect"></select></div>
+      <div class="field"><label>Date or time field</label><select id="dateSelect"></select></div>
+      <div class="field"><label>Group / category</label><select id="groupSelect"></select></div>
+    </div>
+    <div class="field" style="margin-top:13px;max-width:420px">
+      <label>Dataset context (optional)</label>
+      <input id="contextField" placeholder="e.g. Education, healthcare, sales, personal finance">
+    </div>
+    <div class="action-row">
+      <button class="btn btn-primary" id="analyzeBtn">Analyse my data →</button>
+      <button class="btn btn-outline" id="resetBtn">Choose another file</button>
+      <span class="status" id="columnStatus"></span>
+    </div>
+    <div class="loading" id="loading">Preparing your dataset...</div>
+    <div id="uploadNotice" class="notice"></div>
+  </div>
+</section>
+
+<section id="dashboard">
+  <div class="section">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Your analysis</div>
+        <h2>Dataset overview</h2>
+        <p id="datasetMeta">Your dataset has been processed.</p>
+      </div>
+      <div class="action-row no-print" style="margin:0">
+        <button class="btn btn-light" id="downloadBtn">Download report data</button>
+        <button class="btn btn-primary" id="printBtn">Export PDF ↗</button>
+      </div>
+    </div>
+    <div class="card report-intro" style="margin-bottom:15px">
+      <div>
+        <h2 id="headline">Your data analysis is ready.</h2>
+        <p id="executiveText">Explore the results below.</p>
+      </div>
+      <span class="pill" id="aiStatus">Analysis complete</span>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-label">Total</div><div class="kpi-value" id="kpiTotal">—</div><div class="kpi-sub" id="kpiMetric">Selected metric</div></div>
+      <div class="kpi"><div class="kpi-label">Average</div><div class="kpi-value" id="kpiAverage">—</div><div class="kpi-sub">Per valid record</div></div>
+      <div class="kpi"><div class="kpi-label">Highest value</div><div class="kpi-value" id="kpiHighest">—</div><div class="kpi-sub">Maximum observation</div></div>
+      <div class="kpi"><div class="kpi-label">Records analysed</div><div class="kpi-value" id="kpiRows">—</div><div class="kpi-sub">Valid dataset records</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><div><h2>Visual exploration</h2><p>Charts generated from the selected metric and detected dimensions.</p></div></div>
+    <div class="chart-grid">
+      <div class="card chart-card" id="trendCard"><div class="chart-title">Performance over time</div><div class="chart-sub">Metric across available dates</div><div class="chart-wrap"><canvas id="trendChart"></canvas></div></div>
+      <div class="card chart-card" id="groupCard"><div class="chart-title">Group comparison</div><div class="chart-sub">Distribution across the selected category</div><div class="chart-wrap"><canvas id="groupChart"></canvas></div></div>
+      <div class="card chart-card" id="splitCard"><div class="chart-title">Additional breakdown</div><div class="chart-sub">A second categorical perspective</div><div class="chart-wrap"><canvas id="splitChart"></canvas></div></div>
+      <div class="card chart-card" id="weekdayCard"><div class="chart-title">Day-wise pattern</div><div class="chart-sub">Metric grouped by weekday</div><div class="chart-wrap"><canvas id="weekdayChart"></canvas></div></div>
+      <div class="card chart-card" id="hourCard"><div class="chart-title">Time-of-day pattern</div><div class="chart-sub">Metric grouped by hour</div><div class="chart-wrap"><canvas id="hourChart"></canvas></div></div>
+      <div class="card chart-card"><div class="chart-title">Key calculated facts</div><div class="chart-sub">Highlights from the analytical engine</div><div class="facts" id="factsList"></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><div><h2>Recommendations & opportunities</h2><p>Practical next steps informed by your dataset.</p></div></div>
+    <div class="recommendations" id="recommendations"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><div><h2>Data quality</h2><p>A quick check of the dataset's completeness and consistency.</p></div></div>
+    <div class="card">
+      <div class="quality-grid">
+        <div class="quality"><strong id="qualityComplete">—</strong><span>Data completeness</span></div>
+        <div class="quality"><strong id="qualityEmpty">—</strong><span>Empty cells</span></div>
+        <div class="quality"><strong id="qualityDuplicates">—</strong><span>Duplicate rows</span></div>
+      </div>
+      <p id="qualityNote" style="font-size:12px;color:var(--muted);margin:14px 0 0"></p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><div><h2>Dataset preview</h2><p>A sample of the records used for analysis.</p></div></div>
+    <div class="card table-wrap"><table id="previewTable"></table></div>
+  </div>
+
+  <div class="section ask-section no-print">
+    <div class="section-head"><div><h2>Ask your data</h2><p>Ask a question about the dataset in everyday language.</p></div></div>
+    <div class="card">
+      <div class="ask-row">
+        <input id="questionInput" placeholder="e.g. Which category has the highest total?">
+        <button class="btn btn-primary" id="askBtn">Ask →</button>
+      </div>
+      <div class="answer" id="answerBox"></div>
+      <div class="loading" id="askLoading">Thinking about your question...</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 BizInsight.AI · Universal Data Intelligence</span>
+  <span>Your uploaded data is processed for analysis and is not stored by this application.</span>
+</footer>
+</div>
+
+<script>
+let selectedFile = null;
+let currentColumns = null;
+let lastResult = null;
+let charts = {};
+
+const $ = id => document.getElementById(id);
+
+function showNotice(message, type="error"){
+  const box = $("uploadNotice");
+  box.textContent = message;
+  box.className = "notice " + type;
+}
+
+function clearNotice(){
+  $("uploadNotice").className = "notice";
+  $("uploadNotice").textContent = "";
+}
+
+function optionList(select, items, selected, firstLabel){
+  select.innerHTML = "";
+  const first = document.createElement("option");
+  first.value = "";
+  first.textContent = firstLabel;
+  select.appendChild(first);
+
+  (items || []).forEach(item => {
+    const option = document.createElement("option");
+    option.value = item;
+    option.textContent = item;
+    if(item === selected) option.selected = true;
+    select.appendChild(option);
+  });
+}
+
+function makeForm(){
+  const form = new FormData();
+  if(!selectedFile) throw new Error("Please choose a CSV file first.");
+  form.append("csv_file", selectedFile);
+  if(currentColumns){
+    form.append("value", $("valueSelect").value);
+    form.append("multiply", $("multiplySelect").value);
+    form.append("date", $("dateSelect").value);
+    form.append("group", $("groupSelect").value);
+  }
+  form.append("field", $("contextField").value);
+  return form;
+}
+
+async function parseResponse(response){
+  const data = await response.json();
+  if(!response.ok) throw new Error(data.error || "Something went wrong.");
+  return data;
+}
+
+async function chooseFile(file){
+  if(!file) return;
+  if(!file.name.toLowerCase().endsWith(".csv")){
+    showNotice("Please select a .csv file. In Excel, use Save As → CSV UTF-8.");
+    return;
+  }
+  selectedFile = file;
+  $("fileName").textContent = "Selected: " + file.name;
+  $("columnCard").style.display = "block";
+  $("columnStatus").textContent = "Inspecting columns...";
+  clearNotice();
+
+  try{
+    const form = new FormData();
+    form.append("csv_file", file);
+    const response = await fetch("/columns", {method:"POST", body:form});
+    const data = await parseResponse(response);
+    currentColumns = data;
+
+    optionList($("valueSelect"), data.numbers, data.value, "Count records instead");
+    optionList($("multiplySelect"), data.numbers, data.multiply, "No multiplier");
+    optionList($("dateSelect"), data.dates, data.date, "No date field");
+    optionList($("groupSelect"), data.groups, data.group, "No group field");
+
+    $("columnStatus").textContent =
+      `${data.row_count} rows · ${data.column_count} columns detected`;
+    $("columnCard").scrollIntoView({behavior:"smooth", block:"center"});
+  }catch(error){
+    $("columnStatus").textContent = "";
+    showNotice(error.message);
+  }
+}
+
+$("browseBtn").addEventListener("click", () => $("fileInput").click());
+$("fileInput").addEventListener("change", e => chooseFile(e.target.files[0]));
+
+const dropzone = $("dropzone");
+dropzone.addEventListener("dragover", e => {e.preventDefault();dropzone.classList.add("drag");});
+dropzone.addEventListener("dragleave", () => dropzone.classList.remove("drag"));
+dropzone.addEventListener("drop", e => {
+  e.preventDefault();
+  dropzone.classList.remove("drag");
+  chooseFile(e.dataTransfer.files[0]);
+});
+
+document.querySelectorAll("[data-sample]").forEach(button => {
+  button.addEventListener("click", async () => {
+    const name = button.dataset.sample;
+    button.disabled = true;
+    try{
+      const response = await fetch("/sample/" + name);
+      if(!response.ok) throw new Error("This sample file could not be found in the datasets folder.");
+      const blob = await response.blob();
+      const file = new File([blob], name + ".csv", {type:"text/csv"});
+      await chooseFile(file);
+    }catch(error){
+      showNotice(error.message);
+    }finally{
+      button.disabled = false;
+    }
+  });
+});
+
+$("resetBtn").addEventListener("click", () => {
+  selectedFile = null;
+  currentColumns = null;
+  $("fileInput").value = "";
+  $("fileName").textContent = "";
+  $("columnCard").style.display = "none";
+  clearNotice();
+});
+
+$("analyzeBtn").addEventListener("click", async () => {
+  if(!selectedFile) return showNotice("Please choose a CSV file first.");
+  $("analyzeBtn").disabled = true;
+  $("loading").style.display = "block";
+  $("loading").textContent = "Analysing your dataset...";
+  clearNotice();
+
+  try{
+    const response = await fetch("/analyze", {
+      method:"POST",
+      body:makeForm()
+    });
+    const data = await parseResponse(response);
+    lastResult = data;
+    renderDashboard(data);
+    $("dashboard").style.display = "block";
+    $("dashboard").scrollIntoView({behavior:"smooth"});
+  }catch(error){
+    showNotice(error.message);
+  }finally{
+    $("analyzeBtn").disabled = false;
+    $("loading").style.display = "none";
+  }
+});
+
+function fmt(value){
+  if(value === null || value === undefined || value === "") return "—";
+  return Number(value).toLocaleString(undefined, {maximumFractionDigits:2});
+}
+
+function destroyChart(id){
+  if(charts[id]) charts[id].destroy();
+}
+
+function drawChart(id, labels, values, type="bar"){
+  destroyChart(id);
+  const canvas = $(id);
+  const isLine = type === "line";
+  charts[id] = new Chart(canvas, {
+    type: type,
+    data:{
+      labels:labels,
+      datasets:[{
+        data:values,
+        backgroundColor:isLine ? "rgba(115,149,139,.15)" :
+          ["#73958B","#D3B77C","#8295AC","#C58D78","#8C82A8","#91A6A0","#B5A17B"],
+        borderColor:isLine ? "#527968" : "#73958B",
+        borderWidth:isLine ? 2 : 0,
+        borderRadius:isLine ? 0 : 5,
+        fill:isLine,
+        tension:.35,
+        pointRadius:isLine ? 3 : 0
+      }]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{legend:{display:false}},
+      scales:{
+        x:{grid:{display:false},ticks:{color:"#7c8780",font:{size:10}}},
+        y:{grid:{color:"#edf0e9"},ticks:{color:"#7c8780",font:{size:10}}}
+      }
+    }
+  });
+}
+
+function showChartCard(cardId, chartId, rows, type){
+  const card = $(cardId);
+  if(!rows || !rows.length){
+    card.style.display = "none";
+    destroyChart(chartId);
+    return;
+  }
+  card.style.display = "block";
+  drawChart(chartId, rows.map(x=>x[0]), rows.map(x=>x[1]), type);
+}
+
+function renderDashboard(data){
+  const s = data.summary || {};
+  const ai = data.ai || {};
+  const health = s.health || {};
+
+  $("datasetMeta").textContent =
+    `${s.rows || 0} records · ${s.detected_columns?.column_count || "—"} columns · Metric: ${s.metric || s.label || "Records"}`;
+
+  $("headline").textContent = ai.headline || "Your data analysis is ready.";
+  $("executiveText").textContent = (s.facts || []).slice(0,3).join(" ");
+  $("aiStatus").textContent = data.meta?.ai_available ? "Gemini insights" : "Built-in insights";
+
+  $("kpiTotal").textContent = fmt(s.total);
+  $("kpiMetric").textContent = s.metric || s.label || "Selected metric";
+  $("kpiAverage").textContent = fmt(s.average);
+  $("kpiHighest").textContent = fmt(s.highest);
+  $("kpiRows").textContent = fmt(s.valid_rows ?? s.rows);
+
+  showChartCard("trendCard","trendChart",s.trend,"line");
+  showChartCard("groupCard","groupChart",s.groups,"bar");
+  showChartCard("splitCard","splitChart",s.split?.items,"bar");
+  showChartCard("weekdayCard","weekdayChart",s.weekdays,"bar");
+  showChartCard("hourCard","hourChart",s.hours,"line");
+
+  $("factsList").innerHTML = "";
+  (s.facts || []).forEach(fact=>{
+    const div = document.createElement("div");
+    div.className = "fact";
+    div.textContent = fact;
+    $("factsList").appendChild(div);
+  });
+
+  $("recommendations").innerHTML = "";
+  (ai.recommendations || []).forEach((rec,index)=>{
+    const div = document.createElement("article");
+    div.className = "rec";
+    const number = document.createElement("div");
+    number.className = "rec-number";
+    number.textContent = "INSIGHT 0" + (index+1);
+    const title = document.createElement("h3");
+    title.textContent = rec.title || "Recommendation";
+    const why = document.createElement("p");
+    why.innerHTML = "<b>Why it matters</b><br>";
+    why.append(document.createTextNode(rec.why || rec.insight || ""));
+    const action = document.createElement("p");
+    action.innerHTML = "<b>Suggested action</b><br>";
+    action.append(document.createTextNode(rec.action || ""));
+    const impact = document.createElement("p");
+    impact.innerHTML = "<b>Potential impact</b><br>";
+    impact.append(document.createTextNode(rec.impact || "Supports more informed decisions."));
+    div.append(number,title,why,action,impact);
+    $("recommendations").appendChild(div);
+  });
+
+  $("qualityComplete").textContent = (health.completeness ?? 0) + "%";
+  $("qualityEmpty").textContent = fmt(health.empty_cells || 0);
+  $("qualityDuplicates").textContent = fmt(health.duplicate_rows || 0);
+  $("qualityNote").textContent =
+    `${health.unusable_values || 0} unusable metric values were excluded from the selected metric calculations.`;
+
+  const preview = s.detected_columns?.preview;
+  const table = $("previewTable");
+  table.innerHTML = "";
+
+  if(preview?.cols){
+    const thead = document.createElement("thead");
+    const tr = document.createElement("tr");
+    preview.cols.forEach(col=>{
+      const th = document.createElement("th");
+      th.textContent = col;
+      tr.appendChild(th);
+    });
+    thead.appendChild(tr);
+    table.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+    (preview.rows || []).forEach(row=>{
+      const tr = document.createElement("tr");
+      row.forEach(cell=>{
+        const td = document.createElement("td");
+        td.textContent = cell;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+  }
+}
+
+$("askBtn").addEventListener("click", askQuestion);
+$("questionInput").addEventListener("keydown", e=>{
+  if(e.key === "Enter") askQuestion();
+});
+
+async function askQuestion(){
+  const question = $("questionInput").value.trim();
+  if(!question) return;
+
+  $("askBtn").disabled = true;
+  $("askLoading").style.display = "block";
+  $("answerBox").style.display = "none";
+
+  try{
+    const form = makeForm();
+    form.append("question", question);
+    const response = await fetch("/ask",{method:"POST",body:form});
+    const data = await parseResponse(response);
+    $("answerBox").textContent = data.answer;
+    $("answerBox").style.display = "block";
+  }catch(error){
+    $("answerBox").textContent = error.message;
+    $("answerBox").style.display = "block";
+  }finally{
+    $("askBtn").disabled = false;
+    $("askLoading").style.display = "none";
+  }
+}
+
+$("printBtn").addEventListener("click",()=>window.print());
+
+$("downloadBtn").addEventListener("click",()=>{
+  if(!lastResult) return;
+  const s = lastResult.summary;
+  const rows = [
+    ["Metric",s.metric],
+    ["Total",s.total],
+    ["Average",s.average],
+    ["Highest",s.highest],
+    ["Lowest",s.lowest],
+    ["Rows",s.rows],
+    ["Change",s.change],
+    [],
+    ["Group","Value"],
+    ...(s.groups || [])
+  ];
+  const csv = rows.map(row=>row.map(value=>{
+    const text = String(value ?? "");
+    return '"' + text.replace(/"/g,'""') + '"';
+  }).join(",")).join("\n");
+
+  const blob = new Blob([csv],{type:"text/csv;charset=utf-8;"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "bizinsight-analysis.csv";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>

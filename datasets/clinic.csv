@@ -1,0 +1,151 @@
+visit_id,service,fees,visit_date,visit_time,doctor,patient_type,payment_mode
+44,Root Canal,6000,2026-09-01,11:00,Dr Rao,returning,Cash
+125,Filling,2500,2026-09-01,17:30,Dr Mehta,returning,Card
+22,Cleaning,1200,2026-09-02,17:00,Dr Iyer,new,UPI
+26,Check-up,600,2026-09-02,10:30,Dr Rao,returning,Card
+95,Filling,2400,2026-09-03,16:00,Dr Iyer,new,UPI
+36,Cleaning,1200,2026-09-04,09:00,Dr Mehta,new,Card
+42,X-Ray,700,2026-09-04,09:30,Dr Mehta,new,Cash
+124,X-Ray,800,2026-09-04,11:30,Dr Rao,new,UPI
+149,Filling,2500,2026-09-04,09:00,Dr Iyer,new,Card
+2,X-Ray,1000,2026-09-05,09:30,Dr Mehta,returning,Card
+57,Root Canal,6000,2026-09-05,12:30,Dr Mehta,new,Card
+63,Check-up,800,2026-09-05,16:00,Dr Rao,new,Card
+85,Cleaning,1200,2026-09-05,17:30,Dr Mehta,new,Cash
+102,Braces Visit,3500,2026-09-05,09:00,Dr Mehta,new,Cash
+7,X-Ray,800,2026-09-06,17:00,Dr Rao,returning,Card
+37,Check-up,600,2026-09-06,18:30,Dr Rao,new,Card
+84,X-Ray,1000,2026-09-06,18:00,Dr Mehta,returning,Cash
+43,Root Canal,6000,2026-09-07,17:00,Dr Mehta,returning,UPI
+25,Check-up,600,2026-09-08,12:00,Dr Rao,new,UPI
+67,Root Canal,6000,2026-09-08,09:30,Dr Iyer,returning,Card
+83,Root Canal,6000,2026-09-10,17:30,Dr Mehta,new,UPI
+8,X-Ray,800,2026-09-11,18:30,Dr Mehta,new,UPI
+16,Filling,2400,2026-09-11,10:00,Dr Mehta,new,Cash
+47,Braces Visit,3400,2026-09-11,18:00,Dr Mehta,returning,Cash
+92,Braces Visit,3500,2026-09-11,09:30,Dr Mehta,new,UPI
+120,Root Canal,6000,2026-09-11,09:00,Dr Mehta,returning,Card
+39,Braces Visit,3700,2026-09-12,12:00,Dr Rao,new,Card
+78,Cleaning,1400,2026-09-12,10:30,Dr Mehta,new,Card
+148,Cleaning,1200,2026-09-12,16:00,Dr Rao,new,Cash
+64,Filling,2400,2026-09-13,16:00,Dr Mehta,returning,Card
+38,Root Canal,6000,2026-09-14,10:00,Dr Rao,new,UPI
+68,Filling,2500,2026-09-14,11:30,Dr Mehta,new,Cash
+9,Check-up,600,2026-09-15,10:30,Dr Iyer,new,Card
+30,Check-up,800,2026-09-16,17:30,Dr Mehta,new,Cash
+60,Cleaning,1100,2026-09-16,12:30,Dr Iyer,new,Cash
+66,X-Ray,1000,2026-09-16,17:00,Dr Iyer,returning,Cash
+99,Braces Visit,3500,2026-09-16,10:00,Dr Rao,returning,UPI
+6,Check-up,800,2026-09-17,12:30,Dr Rao,returning,Card
+52,Cleaning,1400,2026-09-17,12:00,Dr Mehta,new,Cash
+71,Braces Visit,3400,2026-09-17,11:00,Dr Iyer,returning,Card
+75,Filling,2700,2026-09-18,17:00,Dr Mehta,new,UPI
+144,Root Canal,6200,2026-09-18,10:00,Dr Mehta,returning,UPI
+23,Braces Visit,3700,2026-09-19,12:30,Dr Rao,new,Card
+35,Cleaning,1200,2026-09-19,09:00,Dr Rao,new,Cash
+101,Braces Visit,3500,2026-09-19,11:30,Dr Iyer,returning,UPI
+53,Filling,2500,2026-09-20,10:30,Dr Mehta,returning,UPI
+55,Root Canal,6000,2026-09-20,18:30,Dr Mehta,returning,Cash
+74,Filling,2700,2026-09-20,18:30,Dr Rao,new,Card
+97,X-Ray,700,2026-09-20,18:30,Dr Mehta,new,UPI
+13,Root Canal,6200,2026-09-21,17:30,Dr Iyer,new,Cash
+105,Braces Visit,3400,2026-09-21,12:30,Dr Iyer,returning,Card
+109,Root Canal,6000,2026-09-21,11:00,Dr Mehta,new,Cash
+137,Root Canal,6000,2026-09-21,18:30,Dr Rao,new,Cash
+93,Braces Visit,3500,2026-09-24,12:00,Dr Mehta,new,Cash
+115,Check-up,800,2026-09-24,11:30,Dr Iyer,new,UPI
+89,Filling,2700,2026-09-25,17:30,Dr Rao,new,UPI
+128,Braces Visit,3500,2026-09-25,10:00,Dr Rao,returning,Card
+56,Filling,2500,2026-09-26,17:00,Dr Iyer,new,Cash
+142,Filling,2500,2026-09-26,09:30,Dr Mehta,new,Card
+112,Braces Visit,3700,2026-09-27,16:00,Dr Iyer,returning,Card
+118,Check-up,500,2026-09-27,16:00,Dr Iyer,returning,Cash
+69,Root Canal,6000,2026-09-28,10:00,Dr Mehta,new,Cash
+135,Braces Visit,3400,2026-09-28,18:30,Dr Rao,returning,UPI
+10,Braces Visit,3500,2026-09-29,18:30,Dr Mehta,returning,UPI
+18,Check-up,600,2026-09-29,11:30,Dr Iyer,returning,UPI
+70,Braces Visit,3500,2026-09-29,11:30,Dr Iyer,returning,Card
+131,Filling,2500,2026-09-29,10:30,Dr Mehta,new,Cash
+34,Root Canal,6200,2026-09-30,18:00,Dr Iyer,new,Card
+111,Cleaning,1400,2026-09-30,16:00,Dr Mehta,returning,Cash
+122,Filling,2500,2026-09-30,17:30,Dr Rao,returning,UPI
+32,Filling,2500,2026-10-01,10:30,Dr Rao,returning,Cash
+33,X-Ray,700,2026-10-01,18:30,Dr Iyer,new,UPI
+123,Filling,2500,2026-10-01,10:00,Dr Iyer,returning,UPI
+59,Braces Visit,3400,2026-10-02,17:30,Dr Rao,new,Card
+100,Filling,2400,2026-10-02,17:00,Dr Rao,returning,Card
+146,Filling,2700,2026-10-02,18:30,Dr Mehta,new,Cash
+17,X-Ray,1000,2026-10-03,17:30,Dr Mehta,new,Card
+87,Root Canal,6000,2026-10-03,18:30,Dr Iyer,returning,Cash
+12,X-Ray,800,2026-10-04,11:30,Dr Rao,new,UPI
+114,X-Ray,1000,2026-10-04,12:00,Dr Rao,new,UPI
+132,Cleaning,1100,2026-10-05,12:00,Dr Rao,new,Cash
+11,Filling,2400,2026-10-06,10:30,Dr Mehta,returning,UPI
+41,Filling,2500,2026-10-07,17:30,Dr Iyer,returning,Cash
+46,Cleaning,1200,2026-10-07,17:00,Dr Iyer,new,UPI
+40,Cleaning,1400,2026-10-08,11:30,Dr Iyer,new,Cash
+58,Braces Visit,3400,2026-10-08,09:00,Dr Iyer,returning,UPI
+76,Check-up,800,2026-10-08,16:00,Dr Mehta,new,UPI
+106,Filling,2700,2026-10-08,09:30,Dr Mehta,new,UPI
+133,X-Ray,1000,2026-10-08,18:00,Dr Iyer,returning,UPI
+21,X-Ray,800,2026-10-09,10:30,Dr Mehta,returning,UPI
+49,Cleaning,1400,2026-10-09,12:00,Dr Iyer,new,Cash
+73,Cleaning,1400,2026-10-09,12:30,Dr Iyer,new,Card
+3,Braces Visit,3400,2026-10-10,11:00,Dr Iyer,returning,Card
+94,Cleaning,1400,2026-10-10,18:30,Dr Rao,returning,UPI
+103,Filling,2500,2026-10-10,18:30,Dr Mehta,new,Cash
+107,X-Ray,700,2026-10-10,10:30,Dr Iyer,returning,Card
+117,Cleaning,1200,2026-10-11,11:30,Dr Mehta,new,UPI
+51,Braces Visit,3500,2026-10-12,12:30,Dr Mehta,returning,Card
+54,Cleaning,1200,2026-10-12,11:00,Dr Rao,new,UPI
+130,Filling,2500,2026-10-12,12:00,Dr Mehta,returning,UPI
+88,Root Canal,6200,2026-10-13,18:30,Dr Rao,returning,UPI
+143,Filling,2700,2026-10-13,18:30,Dr Rao,new,Cash
+138,X-Ray,800,2026-10-14,12:00,Dr Mehta,returning,UPI
+24,X-Ray,700,2026-10-15,16:30,Dr Rao,new,UPI
+1,Root Canal,6000,2026-10-16,10:00,Dr Mehta,new,UPI
+20,X-Ray,1000,2026-10-16,09:30,Dr Mehta,new,Cash
+86,Check-up,800,2026-10-17,12:00,Dr Iyer,returning,Cash
+65,Check-up,800,2026-10-18,12:30,Dr Rao,new,Cash
+145,Cleaning,1200,2026-10-18,11:30,Dr Mehta,new,UPI
+127,Root Canal,6000,2026-10-19,12:00,Dr Rao,new,Cash
+15,X-Ray,1000,2026-10-21,11:30,Dr Iyer,new,Cash
+48,Check-up,500,2026-10-22,17:00,Dr Iyer,new,Cash
+61,Cleaning,1200,2026-10-22,11:30,Dr Iyer,returning,UPI
+90,Root Canal,6000,2026-10-22,12:30,Dr Rao,new,UPI
+96,Root Canal,5900,2026-10-22,09:00,Dr Mehta,returning,Card
+62,X-Ray,800,2026-10-23,17:30,Dr Rao,returning,Cash
+72,Filling,2500,2026-10-25,12:00,Dr Mehta,returning,Cash
+31,Braces Visit,3700,2026-10-26,11:00,Dr Rao,new,UPI
+136,Filling,2700,2026-10-26,10:00,Dr Rao,returning,Cash
+139,Filling,2500,2026-10-26,12:00,Dr Iyer,new,UPI
+79,Check-up,600,2026-10-27,16:00,Dr Iyer,returning,UPI
+104,Filling,2400,2026-10-27,17:00,Dr Rao,new,Cash
+4,Filling,2400,2026-10-28,10:00,Dr Rao,returning,Cash
+5,Cleaning,1100,2026-10-28,18:00,Dr Iyer,returning,UPI
+29,Braces Visit,3500,2026-10-28,10:00,Dr Iyer,new,Card
+77,Cleaning,1400,2026-10-28,18:00,Dr Rao,returning,Card
+108,Cleaning,1400,2026-10-28,17:00,Dr Iyer,returning,Cash
+119,Check-up,600,2026-10-28,11:00,Dr Iyer,new,UPI
+129,Cleaning,1200,2026-10-28,12:00,Dr Mehta,new,Cash
+134,Filling,2400,2026-10-29,09:00,Dr Mehta,new,Card
+82,Filling,2400,2026-10-30,17:30,Dr Iyer,returning,Cash
+150,Braces Visit,3500,2026-10-30,17:30,Dr Rao,returning,UPI
+80,Cleaning,1100,2026-10-31,16:00,Dr Iyer,returning,UPI
+91,Cleaning,1200,2026-10-31,18:30,Dr Mehta,new,Card
+98,Braces Visit,3500,2026-10-31,10:00,Dr Iyer,new,UPI
+126,Check-up,800,2026-10-31,11:30,Dr Iyer,new,Cash
+19,Cleaning,1200,2026-11-02,16:00,Dr Rao,new,UPI
+45,Check-up,600,2026-11-02,12:30,Dr Mehta,returning,Card
+81,Braces Visit,3500,2026-11-02,12:00,Dr Mehta,new,UPI
+121,Root Canal,6000,2026-11-02,18:30,Dr Rao,new,Cash
+110,X-Ray,1000,2026-11-03,16:00,Dr Mehta,returning,Cash
+116,Check-up,800,2026-11-03,18:00,Dr Iyer,returning,UPI
+141,X-Ray,1000,2026-11-03,10:00,Dr Rao,new,Card
+147,Check-up,500,2026-11-03,16:00,Dr Mehta,new,UPI
+27,Cleaning,1400,2026-11-05,09:30,Dr Mehta,new,Card
+140,Cleaning,1200,2026-11-06,17:00,Dr Rao,new,UPI
+14,Check-up,600,2026-11-07,17:30,Dr Iyer,new,Cash
+28,Root Canal,6000,2026-11-08,12:30,Dr Mehta,returning,UPI
+50,Cleaning,1200,2026-11-08,11:30,Dr Mehta,new,Cash
+113,Check-up,800,2026-11-08,18:00,Dr Rao,returning,Card

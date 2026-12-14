@@ -1,0 +1,61 @@
+invoice_id,client,service,amount,invoice_date,status
+INV-104,Pixel Labs,Social media pack,6537,2026-09-02,Paid
+INV-105,GreenLeaf Co,Website,25742,2026-09-06,Overdue
+INV-131,Pixel Labs,Logo design,8656,2026-09-07,Paid
+INV-155,Nova Studio,Social media pack,5255,2026-09-07,Paid
+INV-108,Urban Bakes,Website,31282,2026-09-09,Paid
+INV-102,GreenLeaf Co,Website,22121,2026-09-12,Paid
+INV-154,Dr Sharma Clinic,Social media pack,5346,2026-09-12,Paid
+INV-129,Dr Sharma Clinic,Website,29953,2026-09-15,Paid
+INV-146,GreenLeaf Co,Social media pack,6492,2026-09-16,Pending
+INV-116,GreenLeaf Co,Website,23768,2026-09-17,Paid
+INV-125,Nova Studio,Logo design,9637,2026-09-21,Overdue
+INV-133,Nova Studio,Website,21952,2026-09-24,Paid
+INV-140,Nova Studio,Photo editing,3336,2026-09-24,Paid
+INV-145,Nova Studio,Logo design,6661,2026-09-28,Pending
+INV-138,Pixel Labs,Social media pack,4827,2026-10-04,Pending
+INV-126,Nova Studio,Social media pack,5364,2026-10-05,Overdue
+INV-106,GreenLeaf Co,Logo design,7490,2026-10-08,Paid
+INV-157,Dr Sharma Clinic,Logo design,9131,2026-10-14,Paid
+INV-118,Urban Bakes,Logo design,10099,2026-10-19,Overdue
+INV-124,GreenLeaf Co,Logo design,9335,2026-10-21,Paid
+INV-123,Urban Bakes,Photo editing,2823,2026-10-22,Overdue
+INV-159,Nova Studio,Website,20473,2026-10-22,Overdue
+INV-153,Urban Bakes,Photo editing,2478,2026-10-25,Paid
+INV-147,Nova Studio,Photo editing,2777,2026-10-28,Paid
+INV-110,GreenLeaf Co,Social media pack,6844,2026-10-31,Paid
+INV-122,Nova Studio,Social media pack,5454,2026-10-31,Pending
+INV-148,GreenLeaf Co,Photo editing,2931,2026-11-01,Paid
+INV-152,GreenLeaf Co,Photo editing,2879,2026-11-03,Overdue
+INV-121,Pixel Labs,Website,26831,2026-11-10,Paid
+INV-149,Pixel Labs,Photo editing,3719,2026-11-11,Pending
+INV-151,Pixel Labs,Website,21105,2026-11-16,Paid
+INV-119,Urban Bakes,Website,24418,2026-11-17,Pending
+INV-156,GreenLeaf Co,Website,26282,2026-11-17,Paid
+INV-127,Nova Studio,Logo design,7248,2026-11-22,Paid
+INV-103,Urban Bakes,Photo editing,3102,2026-11-24,Paid
+INV-158,Dr Sharma Clinic,Photo editing,3722,2026-11-26,Paid
+INV-144,Dr Sharma Clinic,Website,25751,2026-11-28,Paid
+INV-114,GreenLeaf Co,Website,21695,2026-11-29,Paid
+INV-143,GreenLeaf Co,Logo design,8166,2026-11-29,Pending
+INV-134,Pixel Labs,Logo design,8092,2026-12-01,Overdue
+INV-101,Pixel Labs,Logo design,8513,2026-12-02,Paid
+INV-111,Urban Bakes,Social media pack,7359,2026-12-02,Paid
+INV-139,GreenLeaf Co,Logo design,10358,2026-12-02,Paid
+INV-142,GreenLeaf Co,Social media pack,7508,2026-12-03,Paid
+INV-115,Dr Sharma Clinic,Photo editing,2994,2026-12-13,Paid
+INV-132,Urban Bakes,Logo design,9240,2026-12-16,Paid
+INV-109,Urban Bakes,Website,27932,2026-12-19,Paid
+INV-120,Nova Studio,Social media pack,7315,2026-12-19,Paid
+INV-100,Dr Sharma Clinic,Website,22865,2026-12-24,Overdue
+INV-136,Nova Studio,Social media pack,7127,2027-01-01,Paid
+INV-113,Urban Bakes,Social media pack,5901,2027-01-02,Paid
+INV-128,Dr Sharma Clinic,Logo design,8839,2027-01-03,Paid
+INV-130,Urban Bakes,Social media pack,5998,2027-01-05,Pending
+INV-107,Pixel Labs,Logo design,7827,2027-01-07,Overdue
+INV-141,Urban Bakes,Logo design,7219,2027-01-18,Paid
+INV-112,Dr Sharma Clinic,Social media pack,5803,2027-01-19,Paid
+INV-137,Pixel Labs,Photo editing,2942,2027-01-22,Overdue
+INV-150,GreenLeaf Co,Website,25967,2027-01-24,Paid
+INV-117,Urban Bakes,Social media pack,6776,2027-01-25,Paid
+INV-135,Pixel Labs,Website,22875,2027-01-26,Overdue
