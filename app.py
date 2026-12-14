@@ -110,7 +110,7 @@ Respond ONLY with a single valid JSON object, no markdown, no explanation:
         try:
             client  = Groq(api_key=API_KEY)
             message = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model=os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"),
                 max_tokens=4000,
                 messages=[{"role": "user", "content": prompt}]
             )
